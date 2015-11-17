@@ -7,6 +7,11 @@ Syntax und Semantik z.B. für Klassen sind auf der [PlanUML](http://plantuml.com
 
 Diagramme sind sind genau wie der Quelltext in *englisch* zu halten.
 
+## Online Editoren
+http://www.codeuml.com/
+
+http://www.planttext.com/
+
 ## Einbinden der Diagramme in GitHub
 Das Einbinden der Grafik von den UML Zeichnungen erfolgt über ein Service und Trick von PlanetUML.
 
