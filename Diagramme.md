@@ -24,3 +24,7 @@ Erzeugte Grafik-URL kopieren und z.B. in Markdown einbinden
     ![PlantUML model](http://plantuml.com:80/plantuml/svg/4343...)
 
 Quelle und genauer beschrieben unter [auf Stackoverflow](https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github)
+
+Hinweis: Das caching von GitHub ist zurzeit sehr agressiv, deshalb muss man die URL Adresse immer leicht abändern um ein Update zu erzwingen. Ein einfaches abändern des GET-Parameters reicht dabei aus.
+ 
+    http://plantuml.com/84....83H?v=42
