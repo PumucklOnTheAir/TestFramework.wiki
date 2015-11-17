@@ -5,6 +5,8 @@ Die Diagramme sind beschrieben in PlanetUML.
 
 Syntax und Semantik z.B. für Klassen sind auf der [PlanUML](http://plantuml.com/classes.html) beschrieben
 
+Diagramme sind sind genau wie der Quelltext in *englisch* zu halten.
+
 ## Einbinden der Diagramme in GitHub
 Das Einbinden der Grafik von den UML Zeichnungen erfolgt über ein Service und Trick von PlanetUML.
 
