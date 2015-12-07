@@ -16,6 +16,8 @@ und dann
 
 `logger.critical('critical message')`
 
+
+
 Bsp. Konfiguration für die Ausgabe:
 (Wird zentral in der Server Klasse gemacht)
 
