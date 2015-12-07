@@ -1,6 +1,6 @@
 Zum Loggen wird das Python Modul [logging](https://docs.python.org/3.5/library/logging.html) benutzt.
 
-Normales Anwenden:
+## Normales Anwenden:
 
 `logger = logging.getLogger('fftf.server.Server')`
 
@@ -18,7 +18,7 @@ und dann
 
 
 
-Bsp. Konfiguration für die Ausgabe:
+## Bsp. Konfiguration für die Ausgabe:
 (Wird zentral in der Server Klasse gemacht)
 
 `fh = logging.FileHandler('spam.log')`
